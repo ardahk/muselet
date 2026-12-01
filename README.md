@@ -6,10 +6,9 @@
 
 muselet is a voice agent that actually operates macOS for you, and everything runs on-device on Apple Silicon. No cloud models, no screen uploads. Hold **Right Option**, talk, and a little mascot gets it done while a ghost cursor shows you where it's clicking.
 
-Built at Cal Hacks 13.0 - winner of Best Solo Hack 🏆
+<p align="center">Built at Cal Hacks 13.0 - winner of Best Solo Hack 🏆</p>
 
-[![View on Devpost](https://img.shields.io/badge/View_on_Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/software/museles)
-
+<p align="center"><a href="https://devpost.com/software/museles"><img src="https://img.shields.io/badge/View_on_Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="View on Devpost" /></a></p>
 ## What it can do
 
 - **Instant stuff**: "volume 30", "dark mode", "turn off Wi-Fi", "open Downloads". The router decides in a single forward pass (~60 ms), and the first action lands ~190 ms after you let go of the key.
