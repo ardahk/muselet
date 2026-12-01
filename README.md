@@ -6,7 +6,7 @@
 
 muselet is a voice agent that actually operates macOS for you, and everything runs on-device on Apple Silicon. No cloud models, no screen uploads. Hold **Right Option**, talk, and a little mascot gets it done while a ghost cursor shows you where it's clicking.
 
-Built at Cal Hacks 13.0 — winner of **Best Solo Hack**.
+Built at Cal Hacks 13.0 - winner of Best Solo Hack 🏆
 
 [![View on Devpost](https://img.shields.io/badge/View_on_Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/software/museles)
 
